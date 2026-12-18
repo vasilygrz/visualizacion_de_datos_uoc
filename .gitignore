@@ -1,0 +1,10 @@
+# Se ignora todo y se incluye solo lo que se publica.
+# Cada carpeta tiene además su propio .gitignore.
+/*
+!/.gitignore
+!/.nojekyll
+!/LICENSE
+!/README.md
+!/PEC3/
+# La PRA se añadirá con la parte II; hoy tiene su propio repositorio local.
+# !/PRA/

@@ -1,0 +1,20 @@
+/*-- scss:defaults --*/
+$font-family-sans-serif: Arial, Helvetica, sans-serif;
+$presentation-heading-font: Arial, Helvetica, sans-serif;
+$body-color: #222222;
+$link-color: #0072B2;
+$presentation-font-size-root: 34px;
+$presentation-h2-font-size: 1.6em;
+$presentation-heading-font-weight: 700;
+
+/*-- scss:rules --*/
+.reveal .slides { text-align: left; }
+.reveal h2 { margin-bottom: 1em; }
+.reveal .cifra { display: block; font-size: 2.4em; font-weight: 700; line-height: 1.15; color: #0072B2; }
+.reveal .fuente { font-size: 0.6em; color: #666666; margin-top: 1em; }
+.reveal table { margin: 0 0 1em; width: 100%; }
+.reveal table td, .reveal table th { padding: 0.5em 0.6em 0.5em 0; vertical-align: top; }
+#title-slide { text-align: left !important; }
+#title-slide .quarto-title-authors { justify-content: flex-start; }
+#title-slide .quarto-title-author { padding-left: 0; }
+#title-slide .quarto-title-affiliation a { color: $link-color; }

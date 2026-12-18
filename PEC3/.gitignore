@@ -1,0 +1,26 @@
+# Se ignora todo y se incluye solo lo que forma parte de la entrega
+/*
+!/.gitignore
+!/.python-version
+!/README.md
+!/pyproject.toml
+!/uv.lock
+!/data/
+!/notebook/
+!/src/
+!/presentation/
+
+/src/*
+!/src/graficos_historia.py
+!/src/figura_validacion.py
+
+/presentation/*
+!/presentation/historia.html
+!/presentation/historia_plantilla.html
+!/presentation/diapositivas.qmd
+!/presentation/diapositivas.scss
+!/presentation/diapositivas.html
+!/presentation/img/
+
+.ipynb_checkpoints/
+__pycache__/

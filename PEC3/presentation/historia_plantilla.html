@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Qué turista gasta más en un hotel?</title>
+<style>
+  :root { --tinta: #222; --suave: #666; --linea: #e5e5e5; --portugal: #009E73; --norte: #0072B2; }
+  body { margin: 0; background: #fff; color: var(--tinta);
+         font: 18px/1.6 Arial, Helvetica, sans-serif; }
+  main { max-width: 1000px; margin: 0 auto; padding: 32px 16px 64px; }
+  header { max-width: 720px; margin-bottom: 40px; }
+  h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 12px; }
+  .entradilla { font-size: 1.15rem; color: var(--suave); margin: 0; }
+  section { margin: 56px 0; }
+  section > p, section > h2 { max-width: 720px; }
+  h2 { font-size: 1.4rem; margin: 0 0 12px; }
+  .portugal { color: var(--portugal); font-weight: bold; }
+  .norte { color: var(--norte); font-weight: bold; }
+  .grafico { margin: 24px 0; }
+  .subtitulo { color: #555; margin-top: 0; }
+  details { max-width: 720px; border-top: 1px solid var(--linea); padding-top: 16px; color: var(--suave); font-size: 0.95rem; }
+  summary { cursor: pointer; font-weight: bold; color: var(--tinta); }
+  footer { margin-top: 48px; font-size: 0.85rem; color: var(--suave); }
+  footer h2 { font-size: 1rem; color: var(--tinta); }
+  footer ol { max-width: 720px; padding-left: 20px; }
+  sup { line-height: 0; font-size: 0.7em; }
+  sup a { text-decoration: none; }
+  :target { background: #fff3c4; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>¿Qué turista gasta más en un hotel?</h1>
+  <p class="subtitulo">Lo que cuentan las reservas de dos hoteles portugueses, 2015-2017</p>
+  <p class="entradilla">En 2025, España recibió un récord de casi 97 millones de turistas internacionales<sup><a href="#fuente-1" aria-label="Fuente 1">[1]</a></sup>, de los que más de 41 millones llegaron entre junio y septiembre<sup><a href="#fuente-2" aria-label="Fuente 2">[2]</a></sup>. Solemos pensar que los turistas del norte de Europa gastan más porque tienen más renta. ¿Ocurre lo mismo en Portugal, el país vecino? Lo comprobamos con las reservas de dos hoteles: uno de playa en el Algarve y otro en Lisboa<sup><a href="#fuente-3" aria-label="Fuente 3">[3]</a></sup>.</p>
+</header>
+
+<section>
+  <p>Empecemos por el hotel de playa. En invierno, los clientes más habituales son los <span class="portugal">portugueses</span>. En primavera lo son los del <span class="norte">norte de Europa</span>, que hacen el 39% de las reservas. ¿Aportan también el 39% del ingreso?</p>
+  <div class="grafico">{{grafico_1}}</div>
+</section>
+
+<section>
+  <p>No, aportan el 51%. Con los portugueses ocurre lo contrario: hacen el 26% de las reservas, pero solo aportan el 16% del ingreso. ¿Será que los turistas del norte pagan más por noche?</p>
+  <div class="grafico">{{grafico_2}}</div>
+</section>
+
+<section>
+  <p>Tampoco. Para comparar viajes parecidos, nos fijamos solo en las parejas sin niños. Las del norte pagan menos por noche en las cuatro estaciones. En primavera, por ejemplo, pagan 78 €, mientras que las portuguesas pagan 99 €. Muchas reservan con una agencia de viajes o un touroperador, que suele salir más barato. Entonces, ¿de dónde sale la diferencia?</p>
+  <div class="grafico">{{grafico_3}}</div>
+</section>
+
+<section>
+  <p>La diferencia está en las noches. En primavera, las parejas del norte se quedan 6,7 noches de media y las portuguesas, 3,2. Por eso gastan más en total, aunque paguen menos por cada noche: 523 € por estancia, frente a los 315 € de las portuguesas. ¿Ocurre solo en la playa?</p>
+  <div class="grafico">{{grafico_4}}</div>
+</section>
+
+<section>
+  <p>No, en Lisboa también ocurre. Las parejas del norte y las portuguesas pagan casi lo mismo por noche, con una diferencia de 9 € como máximo, pero las del norte se quedan alrededor de una noche más. Si pulsa "Hotel de playa", puede comparar los dos hoteles. En verano, las parejas del norte y las portuguesas gastan casi lo mismo en el Algarve (781 € y 725 €), porque las portuguesas pagan bastante más por noche.</p>
+  <div class="grafico">{{grafico_5}}</div>
+</section>
+
+<section>
+  <h2>Gasta más quien se queda más noches</h2>
+  <p>El país de origen, por sí solo, no determina el gasto. Las parejas del norte de Europa gastan más de media porque se quedan más noches, no porque paguen más por cada una. Cuando la estancia es igual de larga, puede ocurrir lo contrario: por siete noches de verano en el Algarve, las portuguesas gastan 1.096 € y las del norte, 732 €.</p>
+  <p>Estos datos tienen límites. Proceden de solo dos hoteles y recogen lo que se paga al hotel, no el resto del viaje. Tampoco indican la renta de los clientes ni por qué se quedan más o menos noches.</p>
+  <p>La diferencia entre el gasto por día y el gasto por viaje también aparece en las noticias. En diciembre de 2025, los turistas británicos gastaron en España más por día que los alemanes (175 € frente a 141 €). Sin embargo, los alemanes gastaron más por viaje (1.495 € frente a 1.201 €), porque se quedaron más días<sup><a href="#fuente-4" aria-label="Fuente 4">[4]</a></sup>. Cuando lea que un turista "gasta más", pregúntese si es por día o por viaje y cuántos días se queda.</p>
+</section>
+
+<details>
+  <summary>Cómo se ha calculado</summary>
+  <p>Reservas no canceladas de dos hoteles portugueses entre julio de 2015 y agosto de 2017. Las estaciones son trimestres naturales. Los gráficos de precio y noches usan solo parejas (dos adultos sin niños), sin las filas repetidas y sin las estancias gratuitas, para comparar viajes parecidos. El precio por noche es el que se paga al hotel e incluye las comidas contratadas; no incluye el gasto fuera del hotel. El origen es la nacionalidad registrada en la reserva. "Norte de Europa" agrupa el Reino Unido, Irlanda y los países nórdicos y bálticos. El análisis completo está en el <a href="https://github.com/vasilygrz/visualizacion_de_datos_uoc/blob/main/PEC3/notebook/hotel_bookings.ipynb">notebook de la actividad</a>.</p>
+</details>
+
+<footer>
+  <h2>Fuentes</h2>
+  <ol>
+    <li id="fuente-1">Instituto Nacional de Estadística (2026). <a href="https://www.ine.es/dyngs/Prensa/FRONTUR1225.htm">Frontur, diciembre de 2025 y año 2025</a>. 96,8 millones de turistas, máximo histórico. Datos provisionales.</li>
+    <li id="fuente-2">Instituto Nacional de Estadística (2025). Frontur: <a href="https://www.ine.es/dyngs/Prensa/FRONTUR0625.htm">junio</a>, <a href="https://www.ine.es/dyngs/Prensa/FRONTUR0725.htm">julio</a>, <a href="https://www.ine.es/dyngs/Prensa/FRONTUR0825.htm">agosto</a> y <a href="https://www.ine.es/dyngs/Prensa/FRONTUR0925.htm">septiembre</a> de 2025. Suma de los cuatro meses: 9,5 + 11,0 + 11,3 + 9,7 = 41,5 millones. Datos provisionales.</li>
+    <li id="fuente-3">Antonio, N., de Almeida, A. y Nunes, L. (2019). <a href="https://doi.org/10.1016/j.dib.2018.11.126">Hotel booking demand datasets</a>. <i>Data in Brief</i>, 22, 41-49. Licencia CC BY 4.0. Todas las cifras de los dos hoteles se han calculado con estos datos.</li>
+    <li id="fuente-4">Instituto Nacional de Estadística (2026). <a href="https://www.ine.es/dyngs/Prensa/EGATUR1225.htm">Egatur, diciembre de 2025</a>. Gasto total del viaje, por persona. Datos provisionales.</li>
+  </ol>
+  <p>Vasily Griaznov, 18/12/2026. PEC3 de Visualización de datos, Máster Universitario en Ciencia de Datos, UOC.</p>
+</footer>
+
+</main>
+</body>
+</html>

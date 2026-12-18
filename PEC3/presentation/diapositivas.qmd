@@ -1,0 +1,116 @@
+---
+# La esquina inferior derecha queda libre para la cámara
+title: "¿Qué turista gasta más en un hotel?"
+subtitle: "Lo que cuentan las reservas de dos hoteles portugueses, 2015-2017"
+author: "Vasily Griaznov"
+institute:
+  - "PEC3 - Visualización de datos (M2.859). Máster Universitario en Ciencia de Datos, UOC"
+  - "Historia: [vasilygrz.github.io/visualizacion_de_datos_uoc/PEC3/presentation/historia.html](https://vasilygrz.github.io/visualizacion_de_datos_uoc/PEC3/presentation/historia.html)"
+date: "2026-12-18"
+date-format: "DD/MM/YYYY"
+lang: es
+format:
+  revealjs:
+    theme: [default, diapositivas.scss]
+    width: 1600
+    height: 900
+    margin: 0.06
+    slide-number: true
+    controls: false
+    transition: none
+    center: false
+    embed-resources: true
+---
+
+## Los datos y mi hipótesis
+
+:::: {.columns}
+::: {.column width="50%"}
+[119.390]{.cifra}
+reservas de dos hoteles de Portugal, uno de playa (Algarve) y otro de ciudad (Lisboa), del 01/07/2015 al 31/08/2017
+
+**Pregunta**
+
+¿Gasta más el turista del norte de Europa que el portugués? ¿Paga más por noche o se queda más noches?
+
+**Hipótesis**
+
+El turista del norte de Europa gasta más porque tiene más renta.
+:::
+::: {.column width="50%"}
+**Cautelas**
+
+- El 27% de las filas están repetidas: las quito al comparar parejas
+- El país parece confirmarse al llegar al hotel: uso solo reservas no canceladas
+- Los códigos CN y CHN se comportan de forma distinta: no los uno
+
+::: {.fuente}
+Antonio, de Almeida y Nunes (2019). [*Hotel booking demand datasets*](https://doi.org/10.1016/j.dib.2018.11.126). CC BY 4.0.
+:::
+:::
+::::
+
+## Tres candidatos, una historia
+
+| Posible *insight* | Qué pasó al comprobarlo | Decisión |
+|:------------------|:------------------------|:---------|
+| **El turista del norte de Europa gasta más porque se queda más noches, no porque pague más por cada una** | Se repite los tres años y en los dos hoteles | **La historia** |
+| El británico no es el primer cliente del verano | Cambia según se mire el país o la región | Contexto |
+| El español es quien más paga por noche | Con las mismas comidas, la diferencia baja del 6% al 1% | Descartado |
+
+: {tbl-colwidths="[42,38,20]"}
+
+**El turista del norte gasta más, como esperaba, pero porque se queda más noches, no porque pague más por cada una**. Si la renta influye, no es en el precio por noche.
+
+## El norte de Europa paga menos por noche y casi toda la diferencia se explica
+
+:::: {.columns}
+::: {.column width="62%"}
+![](img/validacion.svg)
+:::
+::: {.column width="38%"}
+**Precio por noche del norte de Europa frente a Portugal**, entre parejas con las mismas condiciones. Hotel del Algarve.
+
+El **44%** de las parejas del norte reserva con una agencia o un touroperador, frente al **13%** de las portuguesas.
+:::
+::::
+
+## Gasta más quien se queda más noches
+
+:::: {.columns}
+::: {.column width="46%"}
+**Para leer una noticia**
+
+España, diciembre de 2025:
+
+| | Por día | Por viaje | Días |
+|:--|--:|--:|--:|
+| Reino Unido | **175 €** | 1.201 € | 6,9 |
+| Alemania | 141 € | **1.495 €** | 10,6 |
+
+::: {.fuente}
+INE (2026). [Egatur, diciembre de 2025](https://www.ine.es/dyngs/Prensa/EGATUR1225.htm). Datos provisionales.
+:::
+:::
+::: {.column width="6%"}
+:::
+::: {.column width="48%"}
+**Límites**
+
+- Dos hoteles y solo el importe de la reserva, sin extras
+- Sin datos de renta ni del motivo del viaje
+- En el verano del Algarve, las parejas del norte y las portuguesas gastan casi lo mismo
+:::
+::::
+
+## Cómo cambió mi interpretación
+
+| Esperaba | Encontré |
+|:---------|:---------|
+| El turista del norte gasta más porque tiene más renta | Gasta más porque se queda más noches; de la renta no hay datos |
+| Los británicos llenan el Algarve en verano | Son los primeros en primavera y en otoño; en verano, los portugueses |
+| En Lisboa, el turista del norte paga más por noche | Paga casi lo mismo |
+
+: {tbl-colwidths="[50,50]"}
+
+**La decisión más difícil**: no contar los dos hoteles por igual. El Algarve lleva la historia y Lisboa la pone a prueba.
